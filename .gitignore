@@ -1,0 +1,94 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.*
+
+# PyInstaller
+*.spec
+
+# Unit test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Type checkers
+.mypy_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Model and large binary files
+*.h5
+*.hdf5
+*.model
+*.ckpt
+models/
+model/
+
+# Data and uploaded content (datasets, audio, images)
+data/
+*/data/
+face/data/
+voice/data/
+flagged/Upload WAV Audio/
+flagged/Predicted Emotion/
+
+# Music / large CSVs
+music/songs/
+*.csv
+
+# One-off local files
+*.sqlite3
+*.db
+
+# Python bytecode
+*.pyc
+
+# Windows temporary files
+~$*
+
+# Ignore secrets/config generated locally
+secrets.json
+
+# Optional: ignore notebook checkpoints and outputs
+output/
+
+# End of .gitignore
